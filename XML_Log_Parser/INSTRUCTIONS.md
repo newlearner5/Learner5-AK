@@ -8,8 +8,8 @@
    ```
 
 2. Open the local browser address printed in the terminal.
-3. Select **Browse files** and upload an `.xml` log file no larger than 10 MB.
-   You can try `examples/sample_log.xml` first.
+3. Select **Browse files** and upload a local `.xml` log file no larger than
+   10 MB.
 4. Review the results table:
    - OSD tax-calculation logs show one row per line-item tax component. The
      table includes line ID, gross amount, ship-to/from address, tax rate,

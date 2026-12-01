@@ -34,8 +34,8 @@ removing the known browser XML-viewer notice; malformed tags and prohibited
 DTD/entity declarations are reported rather than silently rewritten. The latest
 JSON results retain the source file name, result type, and extracted rows.
 
-Try the included [sample log](examples/sample_log.xml) to see all output
-categories.
+The repository does not include XML input logs. Upload a local XML file to use
+the application.
 
 ## Run on Windows
 
@@ -60,6 +60,6 @@ python -m unittest discover -s tests -v
 
 The JSON results file is created after a successful parse. It contains extracted
 values and the uploaded filename; it does not retain the original XML file.
-`results/latest_results.json` is excluded from Git so uploaded log details are
-not accidentally committed. Keep the project directory in a location suitable
-for the sensitivity of your logs.
+`results/` and XML files are excluded from Git so uploaded log details are not
+accidentally committed. Keep the project directory in a location suitable for
+the sensitivity of your logs.
