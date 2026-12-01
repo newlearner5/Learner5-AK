@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StoreTransactionLog>
+  <CompanyDetails>
+    <CompanyName>Example Retail Ltd</CompanyName>
+    <CompanyID>ORG-1000</CompanyID>
+    <GSTIN>SAMPLE-GSTIN-001</GSTIN>
+  </CompanyDetails>
+  <Addresses>
+    <ShipToAddress>
+      <AddressLine>100 Sample Road</AddressLine>
+      <City>Mumbai</City>
+      <State>Maharashtra</State>
+    </ShipToAddress>
+    <ShipFromAddress>
+      <AddressLine>200 Demo Avenue</AddressLine>
+      <City>Pune</City>
+      <State>Maharashtra</State>
+    </ShipFromAddress>
+  </Addresses>
+  <Errors>
+    <ErrorCode>E-204</ErrorCode>
+  </Errors>
+  <Taxes>
+    <GSTTaxRate>18%</GSTTaxRate>
+    <TaxJurisdiction>MH</TaxJurisdiction>
+  </Taxes>
+</StoreTransactionLog>
