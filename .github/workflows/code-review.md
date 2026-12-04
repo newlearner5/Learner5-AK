@@ -11,6 +11,7 @@ permissions:
   copilot-requests: write
 
 engine: copilot
+model: gpt-5.4
 
 imports:
   - .github/agents/Code Review Agent.agent.md
