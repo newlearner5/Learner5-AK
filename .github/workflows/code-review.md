@@ -11,7 +11,6 @@ permissions:
   copilot-requests: write
 
 engine: copilot
-model: claude-sonnet-4.5
 
 imports:
   - .github/agents/Code Review Agent.agent.md
